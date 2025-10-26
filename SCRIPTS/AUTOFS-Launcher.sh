@@ -29,9 +29,9 @@ GITHUB_BASE="https://raw.githubusercontent.com/GlitchLinux/autoFS/refs/heads/mai
 
 STAGES=(
     "stage1-dependencies.sh"
-    "stage2-network-config.sh" 
+    "stage2-network-config.sh"
     "stage3_storage.sh"
-    "stage4_webserver_dark.sh"
+    "stage4_webserver.sh"
 )
 
 for stage in "${STAGES[@]}"; do
